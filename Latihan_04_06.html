@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>Latihan 04 06 - Objek dan Array</title></head>
+<body>
+<h1>Latihan 04 06: Objek dan Array</h1>
+<script>
+  let car = { brand: "Toyota", model: "Corolla", year: 2020 };
+  let fruits = ["apple", "banana"];
+
+  fruits.push("cherry");
+  console.log(fruits);
+
+  let lastFruit = fruits.pop();
+  let firstFruit = fruits.shift();
+  fruits.unshift("strawberry");
+  console.log(lastFruit, firstFruit, fruits);
+
+  console.log(Object.keys(car));
+  console.log(Object.values(car));
+  console.log(Object.entries(car));
+</script>
+</body>
+</html>

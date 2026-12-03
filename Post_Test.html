@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>Post-Test Modul 4</title></head>
+<body>
+<h1>Post-Test Modul 4</h1>
+<p>Buka konsol (Ctrl+Shift+I) untuk melihat hasil.</p>
+<script>
+  // Soal 1: perbedaan scope var, let, const
+  if (true) {
+    var a = 1;
+    let b = 2;
+    const c = 3;
+  }
+  console.log("var a:", a); // 1
+  try { console.log(b); } catch (e) { console.log("let b:", e.message); }
+  try { console.log(c); } catch (e) { console.log("const c:", e.message); }
+
+  // Soal 2: fungsi kuadrat
+  function kuadrat(n) {
+    return n * n;
+  }
+  const kuadratArrow = n => n * n;
+  console.log("Kuadrat 7:", kuadrat(7));        // 49
+  console.log("Kuadrat 7 (arrow):", kuadratArrow(7)); // 49
+
+  // Soal 3: global scope dan local scope
+  let global = "saya global";
+  function tes() {
+    let lokal = "saya lokal";
+    console.log(global); // dapat diakses
+    console.log(lokal);  // dapat diakses
+  }
+  tes();
+  try { console.log(lokal); } catch (e) { console.log("lokal:", e.message); }
+</script>
+</body>
+</html>

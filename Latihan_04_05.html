@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>Latihan 04 05 - Fungsi</title></head>
+<body>
+<h1>Latihan 04 05: Fungsi</h1>
+<script>
+  function greet(name) {
+    return "Hello " + name;
+  }
+
+  function add(a, b) {
+    return a + b;
+  }
+
+  const multiply = (a, b) => a * b;
+
+  function sum() {
+    let total = 0;
+    for (let i = 0; i < arguments.length; i++) {
+      total += arguments[i];
+    }
+    return total;
+  }
+
+  console.log(greet("John"));
+  console.log(add(3, 4));
+  console.log(multiply(3, 4));
+  console.log(sum(1, 2, 3, 4));
+</script>
+</body>
+</html>

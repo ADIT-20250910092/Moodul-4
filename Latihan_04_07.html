@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>Latihan 04 07 - Event Handling dan DOM</title></head>
+<body>
+<h1>Latihan 04 07: Event Handling dan DOM</h1>
+<button id="btn">Klik Saya</button>
+<p id="output">Belum diklik</p>
+<script>
+  const button = document.getElementById("btn");
+  const output = document.querySelector("#output");
+
+  button.addEventListener("click", function (event) {
+    console.log("Button clicked!", event.target);
+    output.innerHTML = "<b>Tombol sudah diklik</b>";
+    output.style.backgroundColor = "yellow";
+  });
+</script>
+</body>
+</html>
